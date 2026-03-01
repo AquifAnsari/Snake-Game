@@ -111,6 +111,3 @@ script.js
 * Improve UI design
 * Add mobile touch controls
 
----
-
-If you want, I can also help you write a **strong GitHub description (short 2–3 lines)** for your profile so it looks professional.
